@@ -1,8 +1,8 @@
 # COP31 veri denetimi
 
-- Kontrol: 2026-12-19T06:16:39.906Z
-- Etkinlik: 171
-- Benzersiz kaynak: 163
+- Kontrol: 2026-12-21T06:21:31.039Z
+- Etkinlik: 154
+- Benzersiz kaynak: 146
 - Hata: 0
 - Uyarı: 0
 
