@@ -22,8 +22,8 @@ events.forEach((event, index) => {
   }
   if (!allowedStatuses.has(event.status)) errors.push(`${ref}: geçersiz durum (${event.status}).`);
   if (!allowedCategories.has(event.cat)) errors.push(`${ref}: geçersiz kategori (${event.cat}).`);
-  if (event.date && !/^2026-\d{2}-\d{2}$/.test(event.date)) errors.push(`${ref}: geçersiz başlangıç tarihi.`);
-  if (event.endDate && !/^2026-\d{2}-\d{2}$/.test(event.endDate)) errors.push(`${ref}: geçersiz bitiş tarihi.`);
+  if (event.date && !/^202[67]-\d{2}-\d{2}$/.test(event.date)) errors.push(`${ref}: geçersiz başlangıç tarihi.`);
+  if (event.endDate && !/^202[67]-\d{2}-\d{2}$/.test(event.endDate)) errors.push(`${ref}: geçersiz bitiş tarihi.`);
   if (event.date && event.endDate && event.endDate < event.date) errors.push(`${ref}: bitiş başlangıçtan önce.`);
   if (!event.date && event.status === "upcoming") warnings.push(`${ref}: yaklaşan kaydın kesin tarihi yok.`);
   if (!event.date && event.status === "ongoing" && /Tarih doğrulanıyor/i.test(event.dateLabel)) {
